@@ -1,0 +1,98 @@
+{
+ "small,1,1": {
+  "population_survival_rate": 1.0,
+  "resource_shortages": 0,
+  "completed_missions": 56,
+  "score": 94.335,
+  "security": 1.0,
+  "missing": 0.0
+ },
+ "small,1,2": {
+  "population_survival_rate": 0.9999,
+  "resource_shortages": 2,
+  "completed_missions": 85,
+  "score": 92.58,
+  "security": 0.9998,
+  "missing": 46.18122022779015
+ },
+ "small,1,3": {
+  "population_survival_rate": 1.0,
+  "resource_shortages": 1,
+  "completed_missions": 61,
+  "score": 88.015,
+  "security": 1.0,
+  "missing": 1.5598290728131445
+ },
+ "small,0,1": {
+  "population_survival_rate": 0.9975,
+  "resource_shortages": 9,
+  "completed_missions": 48,
+  "score": 94.307,
+  "security": 0.9981,
+  "missing": 449.6234311419139
+ },
+ "small,0,2": {
+  "population_survival_rate": 0.9952,
+  "resource_shortages": 24,
+  "completed_missions": 47,
+  "score": 88.26,
+  "security": 0.9902,
+  "missing": 2409.2818058576454
+ },
+ "small,0,3": {
+  "population_survival_rate": 0.9958,
+  "resource_shortages": 13,
+  "completed_missions": 38,
+  "score": 83.975,
+  "security": 0.9939,
+  "missing": 1545.1657908593793
+ },
+ "medium,1,1": {
+  "population_survival_rate": 0.9991,
+  "resource_shortages": 27,
+  "completed_missions": 642,
+  "score": 91.149,
+  "security": 0.9994,
+  "missing": 1345.3077280948803
+ },
+ "medium,1,2": {
+  "population_survival_rate": 0.9998,
+  "resource_shortages": 23,
+  "completed_missions": 657,
+  "score": 91.099,
+  "security": 0.9996,
+  "missing": 864.7513386467086
+ },
+ "medium,1,3": {
+  "population_survival_rate": 0.9982,
+  "resource_shortages": 33,
+  "completed_missions": 727,
+  "score": 93.487,
+  "security": 0.9993,
+  "missing": 1612.8308000094812
+ },
+ "medium,0,1": {
+  "population_survival_rate": 0.9874,
+  "resource_shortages": 143,
+  "completed_missions": 428,
+  "score": 89.45,
+  "security": 0.9934,
+  "missing": 15573.78991032536
+ },
+ "medium,0,2": {
+  "population_survival_rate": 0.9841,
+  "resource_shortages": 142,
+  "completed_missions": 435,
+  "score": 89.325,
+  "security": 0.9926,
+  "missing": 17640.89346660532
+ },
+ "medium,0,3": {
+  "population_survival_rate": 0.9799,
+  "resource_shortages": 182,
+  "completed_missions": 449,
+  "score": 92.022,
+  "security": 0.9904,
+  "missing": 22616.406920374848
+ }
+}

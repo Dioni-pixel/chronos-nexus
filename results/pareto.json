@@ -1,0 +1,26 @@
+{
+ "exhaustive": {
+  "labels": 200000.0,
+  "front": 0.0,
+  "ms": 168.77098859999933,
+  "pruned": 0.0
+ },
+ "dominance": {
+  "labels": 212.5,
+  "front": 3.1,
+  "ms": 1.9938889000059135,
+  "pruned": 761.5
+ },
+ "dominance+corridor": {
+  "labels": 21.4,
+  "front": 2.9,
+  "ms": 0.19990610001059395,
+  "pruned": 98.2
+ },
+ "all": {
+  "labels": 20.5,
+  "front": 2.6,
+  "ms": 0.1797521999833407,
+  "pruned": 94.5
+ }
+}
